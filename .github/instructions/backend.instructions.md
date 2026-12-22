@@ -1,5 +1,5 @@
 ---
-applyTo: "backend/**/*,*.py"
+applyTo: "src/**/*.py"
 ---
 ## Backend Guidelines
 - All API endpoints must be defined in the `routers` folder.
