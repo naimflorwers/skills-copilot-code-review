@@ -2,7 +2,7 @@
 applyTo: "src/**/*.py"
 ---
 ## Backend Guidelines
-- All API endpoints must be defined in the `routers` folder.
+- Define feature API endpoints in the `routers` folder; keep application-level routes such as the root redirect in `src/app.py`.
 - Load example database content from the `database.py` file.
 - Log sensitive error details on the server, and return safe, structured error responses to the frontend.
 - Ensure all APIs are explained in the documentation.
